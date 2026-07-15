@@ -25,3 +25,9 @@ venv/
 
 # Docker
 docker-compose.override.yml
+
+# Personal project notes
+project-plan.md
+
+# GitHub configuration
+.github/
