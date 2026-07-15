@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Öğrenci ve Sınıf Yönetimi</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main>
+      <section aria-labelledby="classes-title">
+        <h2 id="classes-title">Sınıflar</h2>
+
+        <form id="class-form">
+          <label for="class-name">Sınıf adı</label>
+          <input type="text" id="class-name" name="className" />
+          <button type="submit" id="add-class-btn">Ekle</button>
+        </form>
+
+        <div id="class-list" aria-live="polite"></div>
+      </section>
+
+      <section aria-labelledby="students-title">
+        <h2 id="students-title">Öğrenciler</h2>
+
+        <form id="student-form">
+          <input type="hidden" id="student-id" name="studentId" />
+
+          <label for="student-first-name">Ad</label>
+          <input type="text" id="student-first-name" name="firstName" />
+
+          <label for="student-last-name">Soyad</label>
+          <input type="text" id="student-last-name" name="lastName" />
+
+          <label for="student-number">Öğrenci numarası</label>
+          <input type="text" id="student-number" name="studentNumber" />
+
+          <label for="student-class-select">Sınıf</label>
+          <select id="student-class-select" name="classId">
+            <option value="">Sınıf seçiniz</option>
+          </select>
+
+          <button type="submit" id="save-student-btn">Kaydet</button>
+        </form>
+
+        <table id="students-table">
+          <thead>
+            <tr>
+              <th>Ad</th>
+              <th>Soyad</th>
+              <th>Numara</th>
+              <th>Sınıf</th>
+              <th>İşlemler</th>
+            </tr>
+          </thead>
+          <tbody id="students-table-body"></tbody>
+        </table>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+
+
+    <p>Go to <a href="/about">About</a></p>
+  </body>
+</html>

@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+
+{% block title %}Sık Sorulanlar - Öğrenci Yönetim Sistemi{% endblock %}
+
+{% block content %}
+<section>
+    <h2>Sık Sorulanlar (FAQ)</h2>
+    
+    <h3>1. Bu sistem ne işe yarar?</h3>
+    <p>
+        Bu sistem, öğrencilerin ve sınıfların yönetilmesini sağlar. Öğrenci ekleme, düzenleme, silme 
+        ve sınıflara atama işlemlerini yapabilirsiniz.
+    </p>
+    
+    <h3>2. Nasıl yeni bir öğrenci eklenir?</h3>
+    <p>
+        Ana sayfadaki "Öğrenciler" bölümünde yer alan form alanlarını doldurup "Kaydet" butonuna tıklayarak 
+        yeni öğrenci ekleyebilirsiniz.
+    </p>
+    
+    <h3>3. Hangi teknolojiler kullanılmıştır?</h3>
+    <p>
+        Backend tarafı FastAPI, frontend tarafı Flask ve HTML/CSS/JavaScript, veritabanı PostgreSQL 
+        ve konteyner yönetimi Docker Compose kullanılarak geliştirilmiştir.
+    </p>
+    
+    <h3>4. Sistem neden öğretim amaçlı geliştirilmiştir?</h3>
+    <p>
+        Bu proje, web uygulaması geliştirmenin temellerini öğrenmek için tasarlanmıştır. Backend, 
+        frontend, veritabanı, API ve Docker entegrasyonunun nasıl çalıştığını anlamaya yardımcı olur.
+    </p>
+    
+    <h3>5. Verilerim kalıcı mı tutulur?</h3>
+    <p>
+        Evet, tüm veriler PostgreSQL veritabanında kalıcı olarak tutulur. Docker Compose volume 
+        kullanılarak, verileriniz container yeniden başlatıldığında da korunur.
+    </p>
+    
+    <h3>6. Sistem yerel olarak nasıl çalıştırılır?</h3>
+    <p>
+        Docker Compose kurulu olduğu takdirde, proje klasöründe <code>docker-compose up</code> 
+        komutunu çalıştırarak sistemi başlatabilirsiniz.
+    </p>
+</section>
+{% endblock %}

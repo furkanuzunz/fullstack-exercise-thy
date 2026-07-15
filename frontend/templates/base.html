@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Öğrenci Yönetim Sistemi{% endblock %}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="nav-container">
+                <h1>Öğrenci Yönetim Sistemi</h1>
+                <ul>
+                    <li><a href="/">Ana Sayfa</a></li>
+                    <li><a href="/about">Hakkımızda</a></li>
+                    <li><a href="/faq">Sık Sorulanlar</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Öğrenci Yönetim Sistemi. Tüm hakları saklıdır.</p>
+    </footer>
+
+    {% block scripts %}{% endblock %}
+</body>
+</html>

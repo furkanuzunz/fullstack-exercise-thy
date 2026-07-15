@@ -1,0 +1,287 @@
+:root {
+  color-scheme: light;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.5;
+  color: #1f2937;
+  background-color: #f3f4f6;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #f3f4f6;
+  color: #1f2937;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+header {
+  background-color: #1f2937;
+  padding: 16px 0;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+  margin: 0;
+  color: #ffffff;
+  font-size: 24px;
+}
+
+.nav-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+header nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 12px 0 0 0;
+  display: flex;
+  gap: 24px;
+}
+
+header nav a {
+  color: #e5e7eb;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+header nav a:hover {
+  color: #ffffff;
+}
+
+main {
+  max-width: 1100px;
+  margin: 24px auto;
+  padding: 0 24px;
+  display: grid;
+  gap: 24px;
+  flex: 1;
+  width: 100%;
+}
+
+footer {
+  background-color: #1f2937;
+  color: #e5e7eb;
+  text-align: center;
+  padding: 20px 24px;
+  margin-top: auto;
+}
+
+footer p {
+  margin: 0;
+  font-size: 14px;
+}
+
+section {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+h2 {
+  margin-top: 0;
+  margin-bottom: 16px;
+  color: #111827;
+}
+
+h3 {
+  margin-top: 18px;
+  margin-bottom: 10px;
+  color: #111827;
+}
+
+p {
+  margin-top: 0;
+  margin-bottom: 12px;
+}
+
+ul, ol {
+  margin-top: 0;
+  margin-bottom: 12px;
+  padding-left: 20px;
+}
+
+li {
+  margin-bottom: 8px;
+}
+
+code {
+  background-color: #f3f4f6;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-family: 'Courier New', monospace;
+  font-size: 14px;
+}
+
+form {
+  display: grid;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+label {
+  font-weight: 600;
+}
+
+input,
+select,
+button {
+  font: inherit;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+}
+
+input:focus,
+select:focus,
+button:focus {
+  outline: 2px solid #93c5fd;
+  outline-offset: 2px;
+}
+
+button {
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+button:hover {
+  transform: translateY(-1px);
+}
+
+#class-form,
+#student-form {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: end;
+}
+
+#class-form label,
+#class-form input,
+#class-form button,
+#student-form label,
+#student-form input,
+#student-form select,
+#student-form button {
+  width: 100%;
+}
+
+#class-form button,
+#student-form button {
+  background-color: #2563eb;
+  color: #ffffff;
+  border-color: #2563eb;
+}
+
+#class-form button:hover,
+#student-form button:hover {
+  background-color: #1d4ed8;
+}
+
+#class-list ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 10px;
+}
+
+#class-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 14px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  background-color: #f9fafb;
+}
+
+.delete-class-btn {
+  background-color: #dc2626;
+  color: #ffffff;
+  border-color: #dc2626;
+  padding: 6px 10px;
+}
+
+.delete-class-btn:hover {
+  background-color: #b91c1c;
+}
+
+#students-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 8px;
+}
+
+#students-table th,
+#students-table td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #e5e7eb;
+  vertical-align: top;
+}
+
+#students-table th {
+  background-color: #f9fafb;
+  font-weight: 700;
+}
+
+#students-table tbody tr:hover {
+  background-color: #f9fafb;
+}
+
+#students-table button[data-action="edit"] {
+  background-color: #f59e0b;
+  color: #ffffff;
+  border-color: #f59e0b;
+  margin-right: 8px;
+}
+
+#students-table button[data-action="edit"]:hover {
+  background-color: #d97706;
+}
+
+#students-table button[data-action="delete"] {
+  background-color: #ef4444;
+  color: #ffffff;
+  border-color: #ef4444;
+}
+
+#students-table button[data-action="delete"]:hover {
+  background-color: #dc2626;
+}
+
+@media (max-width: 768px) {
+  main {
+    margin: 16px auto;
+    padding: 0 16px;
+  }
+
+  section {
+    padding: 18px;
+  }
+
+  #class-form,
+  #student-form {
+    grid-template-columns: 1fr;
+  }
+
+  #students-table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+
+  header nav ul {
+    flex-direction: column;
+    gap: 8px;
+  }
+}
